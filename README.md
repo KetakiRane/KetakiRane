@@ -1,19 +1,21 @@
-# Media mix model WAPE 22.0%
+# Ketaki Rane
 
-A media mix model splits sales credit across ad channels from how spend moved over time. WAPE is the error score. Add up the absolute dollar misses. Divide by the sum of true incremental sales. Lower is closer. The media mix model’s WAPE is **22.0%**.
+I am a marketing analytics professional. When I was learning, there was not one source where I found the resources. I am putting what I learned in one guide, from basics to intermediate to pro, so others can refer to it. The guide is in progress.
 
-Attribution gives the sale to the last ad click before the order. Its WAPE is **146.3%**.
+Skilled in incrementality testing, attribution, channel performance, and dbt data modeling, using SQL, Python, Looker, and Tableau.
 
-A geo test turns ads off in some places and compares sales. Its WAPE is **83.2%** on the whole book. On the paid-social window it actually measures, the miss is **5.4%**.
+## Measurement benchmark
 
-| Method | Error |
-| --- | ---: |
-| Media mix model | 22.0% WAPE |
-| Attribution | 146.3% WAPE |
-| Geo test | 83.2% WAPE overall, 5.4% on the paid-social window |
+This is the proof piece. It scores three methods against a known answer key.
 
-The mix model is closest on all five channels. Attribution’s largest miss is paid search, high by 265.2%. The geo test is close on the one channel it turns off. It does not estimate the other four.
+A media mix model splits sales credit across ad channels from how spend moved over time. Incremental contribution is the sales the ads added above the sales that would have happened with no ads. WAPE is the sum of absolute dollar misses divided by total true incremental contribution. The media mix model’s WAPE is **22.0%**.
 
-True three-year incremental contribution: paid search $21,973,027, paid social $9,834,758, display $2,619,600, CTV $9,448,620, email $5,760,221.
+Attribution gives each sale to the last ad click before the order. Its WAPE is **146.3%**. Its largest miss is paid search, high by 265.2%.
+
+A geo test turns a channel off in some places and compares sales with places that kept it. Its WAPE is **83.2%**. On the paid-social window it measures, the miss is **5.4%**.
+
+True incremental contribution: paid search $21,973,027, paid social $9,834,758, display $2,619,600, CTV $9,448,620, email $5,760,221.
 
 The misses, the data, and the one command that reruns it are in [marketing-measurement-benchmark](https://github.com/KetakiRane/marketing-measurement-benchmark).
+
+[LinkedIn](https://www.linkedin.com/in/raneketaki/) · [Substack](https://substack.com/@ketaki04)
