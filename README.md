@@ -1,6 +1,8 @@
 # Ketaki Rane
 
-I am a marketing analytics professional. When I was learning, there was not one source where I found the resources. I am putting what I learned in one guide, from basics to intermediate to pro, so others can refer to it. The guide is in progress.
+Marketing analytics, all in one place.
+
+No single source when I was learning. I am putting it all in one guide, from basics to pro. The guide I wish I had. It is in progress.
 
 Skilled in incrementality testing, attribution, channel performance, and dbt data modeling, using SQL, Python, Looker, and Tableau.
 
