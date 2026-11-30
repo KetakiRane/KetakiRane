@@ -12,4 +12,4 @@ Skilled in incrementality testing, attribution, channel performance, and dbt dat
 
 - [marketing-measurement-benchmark](https://github.com/KetakiRane/marketing-measurement-benchmark). Compares three ways to give ads credit. The mix model is closest, at 22.0% error.
 
-[LinkedIn](https://www.linkedin.com/in/raneketaki/) · [Substack](https://substack.com/@ketaki04)
+[LinkedIn](https://www.linkedin.com/in/raneketaki/) · [Substack](https://raneketaki.substack.com)
