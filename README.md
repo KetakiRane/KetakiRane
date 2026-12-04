@@ -1,4 +1,4 @@
-#Hi, I’m Ketaki.
+Hi, I’m Ketaki.
 I spent years turning campaign data into decisions. Along the way I kept wishing someone had explained the hard parts in plain words. So I follow one habit: if a concept took me too long to learn, I write it down so the next person finds it faster.
 
 This profile is that guide, from the first question (what even is marketing analytics?) up through the harder stuff. Notes and projects below. Substack: raneketaki.substack.com
